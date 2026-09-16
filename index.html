@@ -27,6 +27,48 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/css/styles.css" />
+    <style>
+      /* Trust badges row (Licensed Contractors / Quality Workmanship / Safety First / Timely Delivery) */
+      .trust-badges {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+        align-items: start;
+      }
+      .trust-badges .trust-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+        font-weight: 600;
+      }
+      .trust-badges .trust-item .tick {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: rgba(230, 180, 90, 0.15);
+      }
+      .trust-badges .trust-item .tick svg {
+        width: 20px;
+        height: 20px;
+        stroke: #1a2b4c;
+        stroke-width: 3;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      @media (max-width: 640px) {
+        .trust-badges {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 28px 16px;
+        }
+      }
+    </style>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png" />
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
@@ -118,7 +160,7 @@
       </section>
 
       <section class="hero-trust">
-        <div class="container trust-grid">
+        <div class="container trust-badges">
           <div class="trust-item animate" style="transition-delay:0.06s"><span class="tick"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span> Licensed Contractors</div>
           <div class="trust-item animate" style="transition-delay:0.12s"><span class="tick"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span> Quality Workmanship</div>
           <div class="trust-item animate" style="transition-delay:0.18s"><span class="tick"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span> Safety First</div>
